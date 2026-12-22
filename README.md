@@ -1,32 +1,25 @@
-# Hi, I'm [Nishant.S]! 👋
-### AI/ML Enthusiast | Python Developer | Student at Vel Tech High Tech
+<div align="center">
+  <a href="https://github.com/Nishant17s">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Nishant;B.E.+CSE+(AI%2FML)+Student;Building+Applied+AI+%26+Computer+Vision+Systems;Shipping+Code+Daily" alt="Typing SVG" />
+  </a>
+
+  <p>
+    <a href="https://linkedin.com/in/[YOUR-LINKEDIN]"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="mailto:[YOUR-EMAIL]"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+    <a href="[YOUR-PORTFOLIO-URL]"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  </p>
+</div>
 
 ---
 
-## 🚀 About Me
-- 🎓 Currently pursuing my degree at **Vel Tech High Tech**.
-- 🤖 Passionate about **Machine Learning**, **Computer Vision**, and **Deep Learning**.
-- 🛠️ Recently completed **Harvard CS50P (Python)**.
-- 🏎️ Fun Fact: I love my **VW Polo Highline** and tech-driven automotive solutions.
+### About Me
 
-## 📊 My GitHub Stats
-<p align="left">
-<img src="https://github-readme-stats.vercel.app/api?username=[YOUR-USERNAME]&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-<img src="https://streak-stats.demolab.com/?user=[YOUR-USERNAME]&theme=tokyonight" alt="GitHub Streak" />
-</p>
-
-## 🛠️ Tech Stack
-- **Languages:** Python (Primary), C, SQL
-- **AI/ML:** TensorFlow, PyTorch, OpenCV, Scikit-learn
-- **Tools:** Git, GitHub, VS Code, Linux
-- **Interests:** Computer Networks (OSI, TCP/IP), RAID configurations
-
-## 🔥 Current Projects
-- **[AttendAI](Link-to-repo):** An AI-based attendance tracking system presented at internal hackathons.
-- **[365-Day-Code-Challenge](Link-to-repo):** Committing code every day of 2026!
-
-## 📫 Connect with me
-[LinkedIn](Your-Link) | [Portfolio](Your-Link) | [Twitter](Your-Link)
-
----
-*“Consistency is the key to mastery.” Started my 365-day streak on Jan 1, 2026!*
+```yaml
+name: Nishant S.
+degree: B.E. Computer Science & Engineering (AI & ML)
+focus:
+  - Computer Vision & Edge Sensing
+  - Multi-Agent LLM Orchestration & Local Inference
+  - Full-Stack Web Apps & Offline-First PWAs
+currently_building:
+  - Stateful multi-agent workflows & open-source contributions
