@@ -42,7 +42,7 @@
 ```console
 $ nishant --whoami
 
-  NAME       Nishant S
+  NAME       Nishant S.
   ROLE       Applied AI / ML Student Developer
   DEGREE     B.E. Computer Science & Engineering (AI & ML) · 3rd Year
   LOCATION   Chennai, India  (13.0827° N, 80.2707° E)
